@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Wovo",
+      "description": "Skills for turning what your agent builds into pages worth keeping.",
+      "skills": ["visual-explainer", "wovo"]
+    }
+  ]
+}
